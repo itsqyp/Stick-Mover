@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.header {
+  width: 100%;
+  background-color: purple;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 0 transparent;
+  transition: box-shadow 0.25s ease-in-out;
+}
+.header:hover {
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.35);
+}
+
+.header h1 {
+  font-family: sans-serif;
+  font-weight: bold;
+  text-align: center;
+}
+
+.header h1 a {
+  color: inherit;
+  text-decoration: none;
+  display: inline-block;
+  width: 100%;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .header h1 {
+    transition: opacity 0.25s ease-in-out;
+  }
+
+  .header h1:hover {
+    cursor: pointer;
+    opacity: 0.5;
+    animation: fadeText 0.25s ease-in-out forwards;
+  }
+}
+
+@keyframes fadeText {
+  to {
+    opacity: 0.5;
+  }
+}
+
+.theme {
+  width: 100%;
+  flex: 1 0 auto;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #7d3a9b;
+  position: relative;
+  margin: 0 auto;
+}
+
+.theme div {
+  width: 12px;
+  height: 60vh;
+  background-color: #000;
+  border: 3px solid #4b0082;
+  border-radius: 999px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: background-color 0.35s ease-in-out;
+}
+
+.theme div:hover {
+  background-color: #fff;
+}
+
+.theme h1,
+.theme p {
+  text-align: center;
+}
+
+.footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background-color: purple;
+  padding: 8px;
+  min-height: 0;
+}
+
+.footer h1,
+.footer p {
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.footer h1 {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.footer p {
+  font-size: 1rem;
+}
+
+h1,
+p {
+  text-align: center;
+}
+
+p > span {
+  font-size: inherit;
+}
